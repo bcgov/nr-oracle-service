@@ -40,7 +40,7 @@ jobs:
           git-push: "true"
 
       - name: Create Release
-        uses: softprops/action-gh-release@8a0cd651e5b2365bd640854a3fa5dfc70e4875f3 # v3.0.4
+        uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60 # v3.0.5
         if: steps.changelog.outputs.version != ''
         continue-on-error: true
         env:
@@ -76,7 +76,7 @@ jobs:
               Dockerfile.certs
     steps:
       - uses: actions/checkout@v7
-      - uses: bcgov/actions/builder@acc058abf85bb183dad21b839a92a40a4ff47af3 # v0.14.0
+      - uses: bcgov/actions/builder@92b2d30258fc67af14cdaa1b6ffddbf6dce86118 # v0.17.0
         with:
           package: ${{ matrix.package }}
           tags: ${{ needs.semantic-release.outputs.version }}
