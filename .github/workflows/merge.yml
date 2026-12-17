@@ -76,7 +76,7 @@ jobs:
               Dockerfile.certs
     steps:
       - uses: actions/checkout@v7
-      - uses: bcgov/actions/builder@92b2d30258fc67af14cdaa1b6ffddbf6dce86118 # v0.17.0
+      - uses: bcgov/actions/builder@32a9fac5afe745cca5b5ea52daf84261eaadf4b4 # v0.17.1
         with:
           package: ${{ matrix.package }}
           tags: ${{ needs.semantic-release.outputs.version }}
