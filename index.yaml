@@ -2,6 +2,18 @@ apiVersion: v1
 entries:
   nr-oracle-service:
   - apiVersion: v2
+    appVersion: v0.8.66
+    created: "2026-12-23T05:09:51.155156623Z"
+    description: A Helm chart for Kubernetes to deploy the nr-oracle-service which
+      uses Quarkus API to connect to Oracle DB over encrypted connection.
+    digest: 902194f32279ddcd0c03883790f5284e6601c95a1e2e8c9687dc3368b94077af
+    icon: https://raw.githubusercontent.com/bcgov/nr-oracle-service/main/charts/nr-oracle-service/.github/graphics/helm_logo.png
+    name: nr-oracle-service
+    type: application
+    urls:
+    - https://github.com/bcgov/nr-oracle-service/releases/download/nr-oracle-service-0.8.66/nr-oracle-service-0.8.66.tgz
+    version: 0.8.66
+  - apiVersion: v2
     appVersion: v0.8.65
     created: "2026-12-17T06:08:23.186782346Z"
     description: A Helm chart for Kubernetes to deploy the nr-oracle-service which
@@ -1105,4 +1117,4 @@ entries:
     urls:
     - https://github.com/bcgov/nr-oracle-service/releases/download/nr-oracle-service-0.0.2/nr-oracle-service-0.0.2.tgz
     version: 0.0.2
-generated: "2026-12-17T06:08:23.187208257Z"
+generated: "2026-12-23T05:09:51.155325345Z"
